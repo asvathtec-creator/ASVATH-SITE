@@ -1,0 +1,18 @@
+/*
+ * Tokens de cor oficiais (HEX inalteráveis). Apenas ASVATH e Gráfica na v1 (D3).
+ * Os tokens semânticos (superfícies claras/escuras, texto) são definidos na
+ * Fase 2 com verificação de contraste por combinação.
+ * Atenção: --asv-cinza-mineral sobre --asv-branco-quente tem contraste 4,10:1
+ * e NÃO deve ser usado em texto normal.
+ */
+:root {
+  --asv-carvao: #101010;
+  --asv-champagne: #C6A15B;
+  --asv-branco-quente: #F4F0E7;
+  --asv-cinza-mineral: #77746D;
+
+  --grafica-tinta: #171717;
+  --grafica-coral: #F04B35;
+  --grafica-amarelo-impressao: #F2C94D;
+  --grafica-papel-natural: #F5F1E8;
+}

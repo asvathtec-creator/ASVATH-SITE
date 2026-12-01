@@ -1,0 +1,23 @@
+{
+  "name": "asvath-site",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ASVATH — website público, painel administrativo e design tokens (monorepo pnpm).",
+  "packageManager": "pnpm@9.15.0",
+  "engines": { "node": ">=20.11" },
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter \"./apps/*\" dev",
+    "dev:web": "pnpm --filter @asvath/web dev",
+    "dev:admin": "pnpm --filter @asvath/admin dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "verify": "node scripts/verify-foundation.mjs",
+    "check": "pnpm verify && pnpm lint && pnpm typecheck && pnpm build",
+    "db:up": "docker compose up -d db",
+    "db:down": "docker compose down"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
